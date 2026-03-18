@@ -29,6 +29,13 @@ export default function Home() {
       description:
         'In that webpage I used Next.js, Tailwind CSS, Supabase and Rest API. You can search vinyl albums, add them to your collection, and manage your vinyl library.',
     },
+    {
+      name: 'Flying Machine App',
+      url: 'https://flying-machines.vercel.app/',
+      github: 'https://github.com/Kpeti962/flying-machines-app',
+      description:
+        'In that webpage I used Next.js, Tailwind CSS, Strapi, and Node.js. That is just a simple app, where you can watch some AI airplanes and filter them by different attributes. The data is stored in Strapi and I used Node.js to fetch the data from Strapi and send it to the frontend. You can send emails to the admin and the admin can manage the messages in Strapi.',
+    },
   ];
   const referencesInternship = [
     {
@@ -97,7 +104,7 @@ export default function Home() {
               width={200}
               height={200}
               src='/profile.jpg'
-              className='overflow-hidden scale-150'
+              className='overflow-hidden scale-110 translate-y-10 '
               alt='Profile'
             />
           </div>
@@ -132,7 +139,7 @@ export default function Home() {
                 user-friendly interfaces that deliver a great user experience.
               </p>
               <p className='text-slate-200 leading-relaxed text-lg'>
-                I am currently working as an intern in Budapest for 1 year as a
+                I worked as an intern in Budapest for 1 year as a
                 junior frontend developer and I would like to advance in the
                 same field.
               </p>
